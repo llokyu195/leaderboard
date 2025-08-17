@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html, body, #app {
+  background-color: #0f0f0f;
+  color: #f0f0f0;
+  height: 100%;
+  width: 100%;
+  min-height: 680px;
+  min-width: 320px;
+}
